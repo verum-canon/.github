@@ -5,7 +5,9 @@ organización.
 
 | Archivo | Para qué |
 |---|---|
-| [`profile/README.md`](profile/README.md) | El perfil que se ve al entrar en la organización (cuando sea pública) |
+| [`profile/README.md`](profile/README.md) | El perfil que se ve al entrar en la organización |
+| [`profile/assets/`](profile/assets) | Los SVG del perfil: encabezado, flujo y stack (generados) |
+| [`tools/`](tools/README.md) | El script que genera esos SVG, y cómo ejecutarlo |
 
 También es el lugar para documentación compartida y flujos de integración reutilizables; hoy no hay
 ninguno. Los proyectos viven en repositorios separados.
