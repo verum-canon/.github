@@ -17,11 +17,20 @@ que se puede comprobar**.
 
 ## Qué lo distingue
 
-|  |  |
-|---|---|
-| **Gobernado**<br>Nada se publica sin la aprobación de alguien distinto de quien lo propuso, y todo queda en un historial. | **Exacto**<br>Las fórmulas usan aritmética decimal y el redondeo se declara en la definición. |
-| **Con vigencias**<br>Cada fecha se calcula con la regla que estaba aprobada para ella; si una pregunta mezcla reglas, Verum pregunta en vez de elegir. | **Con datos reales**<br>Cada variable se lee con una consulta aprobada, en solo lectura. |
-| **Con recibo**<br>Cada cálculo deja un comprobante: qué definición, qué versión, qué datos. | **Hecho para agentes**<br>Un servidor [MCP](https://modelcontextprotocol.io) y un kit de conexión para que cualquier agente lo use. |
+<table>
+  <tr>
+    <td width="50%"><b>Gobernado</b><br>Nada se publica sin la aprobación de alguien distinto de quien lo propuso, y todo queda en un historial.</td>
+    <td width="50%"><b>Exacto</b><br>Las fórmulas usan aritmética decimal y el redondeo se declara en la definición.</td>
+  </tr>
+  <tr>
+    <td><b>Con vigencias</b><br>Cada fecha se calcula con la regla que estaba aprobada para ella; si una pregunta mezcla reglas, Verum pregunta en vez de elegir.</td>
+    <td><b>Con datos reales</b><br>Cada variable se lee con una consulta aprobada, en solo lectura.</td>
+  </tr>
+  <tr>
+    <td><b>Con recibo</b><br>Cada cálculo deja un comprobante: qué definición, qué versión, qué datos.</td>
+    <td><b>Hecho para agentes</b><br>Un servidor <a href="https://modelcontextprotocol.io">MCP</a> y un kit de conexión para que cualquier agente lo use.</td>
+  </tr>
+</table>
 
 ## El stack
 
