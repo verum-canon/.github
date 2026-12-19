@@ -1,11 +1,6 @@
-<h1 align="center">Verum</h1>
-
 <p align="center">
-  <strong>Que una cifra de negocio no la improvise un modelo.</strong><br>
-  Definiciones corporativas versionadas, aprobadas por personas y consultables por agentes de IA.
+  <img src="assets/header.svg" alt="verum: que una cifra de negocio no la improvise un modelo" width="100%">
 </p>
-
----
 
 Verum guarda las definiciones de una empresa (métricas, fórmulas, reglas y conceptos) con su versión
 y su aprobación, y deja que los agentes de IA las consulten.
@@ -14,23 +9,25 @@ Cuando un agente pregunta «¿cuánto fue la comisión de este mes?», Verum no 
 reales, aplica la definición aprobada para esa fecha y responde con **la versión usada y un recibo
 que se puede comprobar**.
 
-```text
-una persona propone  →  otra persona aprueba  →  la definición queda publicada, con su versión
+## Cómo funciona
 
-un agente pregunta   →  Verum lee los datos   →  calcula  →  responde con versión y recibo
-```
+<p align="center">
+  <img src="assets/flow.svg" alt="Gobernar: una persona propone, otra persona aprueba y se publica una versión nueva. Consultar: el agente pregunta, Verum lee los datos reales, calcula con decimales exactos y responde con la versión y un recibo." width="100%">
+</p>
 
 ## Qué lo distingue
 
-- **Gobernado.** Ningún cambio se publica sin la aprobación de alguien distinto de quien lo propuso,
-  y todo queda en un historial.
-- **Exacto.** Las fórmulas usan aritmética decimal y el redondeo se declara en la definición.
-- **Con vigencias.** Cada fecha se calcula con la regla que estaba aprobada para ella; si una
-  pregunta mezcla reglas, Verum pregunta en vez de elegir.
-- **Con datos reales.** Cada variable se lee con una consulta aprobada, en solo lectura.
-- **Con recibo.** Cada cálculo deja un comprobante: qué definición, qué versión, qué datos.
-- **Hecho para agentes.** Un servidor [MCP](https://modelcontextprotocol.io) y un kit de conexión para
-  que cualquier agente lo use.
+|  |  |
+|---|---|
+| **Gobernado**<br>Nada se publica sin la aprobación de alguien distinto de quien lo propuso, y todo queda en un historial. | **Exacto**<br>Las fórmulas usan aritmética decimal y el redondeo se declara en la definición. |
+| **Con vigencias**<br>Cada fecha se calcula con la regla que estaba aprobada para ella; si una pregunta mezcla reglas, Verum pregunta en vez de elegir. | **Con datos reales**<br>Cada variable se lee con una consulta aprobada, en solo lectura. |
+| **Con recibo**<br>Cada cálculo deja un comprobante: qué definición, qué versión, qué datos. | **Hecho para agentes**<br>Un servidor [MCP](https://modelcontextprotocol.io) y un kit de conexión para que cualquier agente lo use. |
+
+## El stack
+
+<p align="center">
+  <img src="assets/stack.svg" alt="Tecnologías de Verum por capa. Núcleo: Rust y MCP. Datos: Dolt, PostgreSQL y Supabase. Web: Next.js, React, TypeScript y Vercel. Agentes: Claude y Gemini. Herramientas: Docker, Python y GitHub Actions." width="100%">
+</p>
 
 ## Las piezas
 
